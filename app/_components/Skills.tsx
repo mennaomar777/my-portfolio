@@ -9,7 +9,7 @@ const skills = [
   },
   {
     title: "Frameworks",
-    items: ["React", "Next.js (App Router)", "Vue.js"],
+    items: ["React", "Next.js (App Router)", "Vue.js", "Nuxt"],
   },
   {
     title: "Styling & UI",
@@ -24,7 +24,7 @@ const skills = [
   },
   {
     title: "State & Data Management",
-    items: ["Redux Toolkit", "Context API", "React Query"],
+    items: ["Redux Toolkit", "Context API", "React Query", "Pinia"],
   },
   {
     title: "Forms & Validation",
@@ -32,7 +32,7 @@ const skills = [
   },
   {
     title: "Tools & Workflow",
-    items: ["Git & GitHub", "Vercel", "Supabase", "REST APIs", "Figma"],
+    items: ["Git & GitHub", "Vercel", "Supabase", "REST APIs", "Figma", "Agile"],
   },
 ];
 
